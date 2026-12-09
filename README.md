@@ -1,7 +1,7 @@
 # Hi, I'm Gürcü Çetin 👋
-- 🎓1-st year **Software Softwarean and Data Engineering** student at **Singidunum University**  (Belgrade, Serbia)
+- 🎓 1st-year **Software and Data Engineering** student at **Singidunum University** (Belgrade, Serbia)
 - 🎯 Goal: becoming a **Full Stack Web Developer** with JavaScript and TypeScript 
-- 💳 Interested in **e-commerce**,**payment systems** and **3D Web**
+- 💳 Interested in **e-commerce**, **payment systems** and **3D web**
 - 🌱 Learning step by step and sharing my progress here
 
 ## 🛠️ Tools I use
